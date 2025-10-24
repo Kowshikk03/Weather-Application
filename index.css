@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+} 
+
+.container {
+    display: flex;
+    align-items: center;
+}
+
+.weather-input {
+    width: 25%;
+    position: fixed;
+    inset: 0;
+    background-color: #78c1f3;
+    padding: 1rem;
+}
+
+.weather-input .feelsLike,
+.weather-input .description,
+.weather-input .date,
+.weather-input .city {
+    padding: 5px;
+}
+
+.temperature {
+    font-size: 4rem;
+    text-align: center;
+    display: flex;
+    font-weight: 300;
+}
+
+.weatherIcon {
+    background-position: 50% !important;
+    background-repeat: no-repeat !important;
+    background-size: contain !important;
+    display: block;
+    height: 30%;
+    margin: 2rem 0 auto;
+}
+
+.input-group {
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+.input-group input {
+    background-color: #f8f8f8;
+    text-transform: capitalize;
+    padding: 0.6rem 2.5rem 0.6rem 0.8rem;
+    font-size: 14px;
+    border-radius: 6px;
+    width: 100%;
+    outline: none;
+    border: none;
+}
+
+.input-group .fa-search {
+    position: absolute;
+    right: 10px;
+    color: #909090;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.weather-output {
+    width: 75%;
+    position: fixed;
+    inset: 0;
+    margin-left: 25%;
+    padding: 2rem;
+    background: #f6f6f6;
+    overflow: auto;
+}
+
+.Highlight {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+
+}
+
+.Highlight div {
+    height: 200px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #78c1f3;
+    border-radius: 20px;
+    padding: 1rem;
+}
+
+.Highlight i {
+    font-size: 45px;
+}
+
+.description {
+    font-size: 25px;
+}
+
+.heading {
+    margin: 1rem 0;
+    font-size: xx-large;
+}
